@@ -1,10 +1,13 @@
 ---
 data_file: tool-routing
-last_updated: 2025-05-26
+last_updated: 2026-07-16
 validity_period: 6 months
-next_update_expected: 2025-11-26
+next_update_expected: 2027-01-16
 notes: "Actualizar cuando aparezcan nuevas herramientas relevantes
-        o cuando las existentes cambien su sintaxis de prompting."
+        o cuando las existentes cambien su sintaxis de prompting.
+        Revisión julio 2026: las estructuras de prompt de las suites siguen
+        vigentes. Para video, considerar también Google Veo (Flow) y Kling —
+        ver creative-production-inventory/data/genai-trends-influencer.md."
 ---
 
 # Datos: Routing de Herramientas y Templates Base
@@ -128,9 +131,9 @@ Para v0.dev / Bolt.new:
 
 ---
 data_file: reasoning-models
-last_updated: 2025-05-26
+last_updated: 2026-07-16
 validity_period: 2 months
-next_update_expected: 2025-07-26
+next_update_expected: 2026-09-16
 notes: "ACTUALIZAR CON FRECUENCIA. Los modelos nativamente razonadores
         se actualizan y lanzan constantemente. Esta lista puede quedar
         desactualizada en semanas. Verificar antes de usar."
@@ -141,44 +144,58 @@ agent_instruction: >
   la regla de no-CoT.
 ---
 
-# Datos: Modelos Nativamente Razonadores (mayo 2025)
+# Datos: Modelos Nativamente Razonadores (julio 2026)
+
+## Cambio estructural del mercado
+
+```
+Desde 2025 el razonamiento nativo dejó de ser una excepción: todas las
+familias frontier actuales integran thinking interno de fábrica.
+La regla práctica se invirtió — hoy lo excepcional es el modelo que
+SÍ necesita Chain of Thought explícito.
+```
 
 ## Modelos que NO deben recibir Chain of Thought explícito
 
 ```
 OpenAI:
-  o3, o3-mini, o4-mini, o1, o1-mini, o1-preview
-  → Tienen thinking interno. CoT explícito degrada el output.
+  Familia GPT-5.x: GPT-5.6 (Sol / Terra / Luna), GPT-5.5
+  Serie o legada: o3, o4-mini
+  → Razonamiento nativo integrado. CoT explícito degrada el output.
 
 Anthropic:
-  Claude 3.7 Sonnet (modo extended thinking activado)
-  → Solo cuando el usuario activa explícitamente extended thinking.
-  → Claude en modo normal SÍ se beneficia de CoT.
+  Claude Fable 5, Claude Opus 4.8, Claude Sonnet 5
+  → Todos con extended thinking nativo.
 
 Google:
-  Gemini 2.5 Flash Thinking
-  Gemini 2.5 Pro (con thinking activado)
+  Gemini 3.5 Pro (con Deep Think), Gemini 3.5 Flash,
+  Gemini 3.1 Pro, Gemini 2.5 Pro/Flash (con thinking)
   → Cuando el modo thinking está activo.
 
 DeepSeek:
-  DeepSeek-R1 y variantes (R1-Zero, R1-Distill)
-  → Siempre. Son modelos razonadores nativos.
+  DeepSeek V4, V3.2, y la línea R1
+  → Razonadores nativos, abiertos (open-weight).
 
-Qwen:
-  Qwen3 (modo thinking)
-  QwQ-32B
+Otros open-weight razonadores:
+  Qwen 3.5/3.7 (modo thinking), Kimi K2.6, GLM 5.2,
+  MiniMax M3, gpt-oss 120B
   → Cuando el modo thinking está activo.
+
+Fuente: OpenAI (lanzamiento GPT-5.6, 9 julio 2026), leaderboards
+        llm-stats.com y fmrt.ai (julio 2026).
 ```
 
 ## Modelos estándar que SÍ se benefician de CoT
 
 ```
-Anthropic:   Claude 3.5 Sonnet, Claude 3 Opus, Claude 3 Haiku
-             Claude Sonnet 4 (sin extended thinking)
-OpenAI:      GPT-4o, GPT-4-turbo, GPT-3.5-turbo
-Google:      Gemini 1.5 Pro/Flash (sin thinking)
-Meta:        Llama 3.x (todos)
-Mistral:     Mistral Large, Mixtral (todos)
+Modelos legados sin thinking nativo:
+  OpenAI:  GPT-4o, GPT-4-turbo, GPT-4.1 (sin razonamiento)
+  Google:  Gemini 1.5 Pro/Flash
+  Meta:    Llama 3.x y 4.x (sin modo thinking)
+  Mistral: Mistral Large, Mixtral
+
+Modelos pequeños o destilados en general
+  → El scaffolding de razonamiento sigue mejorando su output.
 ```
 
 ## Regla de aplicación
