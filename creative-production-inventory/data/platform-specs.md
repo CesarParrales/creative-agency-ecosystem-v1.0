@@ -1,14 +1,14 @@
 ---
 data_file: platform-specs
-last_updated: 2025-05-01
-primary_source: Meta, TikTok, Google, LinkedIn official specs + IAB 2025
-source_publication_date: 2025-01-01
+last_updated: 2026-07-16
+primary_source: Meta, TikTok, Google, LinkedIn official specs + IAB, verificación web julio 2026
+source_publication_date: 2026-07-16
 validity_period: 3 months
-next_update_expected: 2025-08-01
+next_update_expected: 2026-10-16
 notes: "Verificar siempre en help.instagram.com, ads.tiktok.com/help, support.google.com/youtube antes de producción final."
 ---
 
-# Datos: Especificaciones de Plataformas 2025
+# Datos: Especificaciones de Plataformas 2026
 
 ## META (Instagram + Facebook)
 
@@ -18,21 +18,27 @@ Cuadrado:   1080x1080px | Ratio 1:1
 Vertical:   1080x1350px | Ratio 4:5 — RECOMENDADO para feed
 Horizontal: 1080x566px  | Ratio 1.91:1
 Video:      3s-60min | MP4/MOV | H.264 | AAC audio
+
+⚠️ Grid de perfil ahora rectangular (3:4): diseñar miniaturas
+considerando el recorte 3:4 en el perfil, no el cuadrado 1:1.
 ```
 
 ### Instagram Stories y Reels
 ```
 Dimensiones: 1080x1920px | Ratio 9:16
 Zona segura: 250px desde arriba y abajo (UI de la app)
-Stories:     Máx 15s por card
-Reels:       15s / 30s / 60s / 90s recomendados | Máx 15min
+Stories:     Máx 60s por card (los videos más largos se segmentan)
+Reels:       Estándar hasta 3min (cámara in-app); subidas desde galería
+             hasta 20min en cuentas con el rollout más reciente
+             Sweet spot de alcance: 7-30s
 Formato:     MP4 | H.264 | AAC | 30fps mínimo
 ```
 
 ### TikTok
 ```
 Dimensiones: 1080x1920px | Ratio 9:16 OBLIGATORIO
-Duración:    15s / 30s / 60s / 3min recomendados | Máx 10min
+Duración:    Grabación in-app hasta 10min; subida desde galería hasta 60min
+             Recomendados: 15s / 30s / 60s / 3min
 Formato:     MP4/MOV | H.264 | AAC | 29.97-60fps
 Zona segura: 150px arriba, 250px abajo
 ```
@@ -47,7 +53,8 @@ Brand Takeover: imagen 3-5s / video 3-60s
 ### YouTube
 ```
 Video:       1920x1080px mínimo | 3840x2160 recomendado | Ratio 16:9
-Shorts:      1080x1920px | Ratio 9:16 | Máx 60s
+Shorts:      1080x1920px | Ratio 9:16 | Máx 3min (desde octubre 2024);
+             todo video vertical <3min se clasifica como Short
 Thumbnail:   1280x720px | JPG/PNG | Máx 2MB
 Bumper ad:   6s non-skippable
 TrueView:    Saltable a los 5s | Mínimo 12s

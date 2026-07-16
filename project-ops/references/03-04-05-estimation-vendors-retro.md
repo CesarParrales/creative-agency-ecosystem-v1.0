@@ -159,11 +159,14 @@ Horas estimadas: [N]h · Horas reales: [N]h · Variación: [+/-N]h ([%])
 ```yaml
 ---
 data_file: production-timelines-hours
-last_updated: 2025-05-26
+last_updated: 2026-07-16
 validity_period: 12 months
-next_update_expected: 2026-05-26
+next_update_expected: 2027-07-16
 notes: "Estas estimaciones son referencias para proyectos estándar.
-        Ajustar según la complejidad del cliente y la madurez del equipo."
+        Ajustar según la complejidad del cliente y la madurez del equipo.
+        Revisión julio 2026: los timelines se conservan; considerar que la
+        adopción de IA generativa en producción puede comprimir las fases
+        de desarrollo de piezas — calibrar contra los últimos proyectos reales."
 ---
 ```
 

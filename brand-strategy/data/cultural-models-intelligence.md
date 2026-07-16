@@ -221,10 +221,13 @@ EXTENSIONES FALLIDAS (y por qué):
 
 ---
 data_file: competitive-intelligence
-last_updated: 2025-05-01
+last_updated: 2026-07-16
 primary_source: Herramientas de mercado + fuentes abiertas verificadas
 validity_period: 6 months
-next_update_expected: 2025-11-01
+next_update_expected: 2027-01-16
+notes: "Revisión julio 2026: las herramientas listadas (Meta Ad Library,
+        Google Ads Transparency, TikTok Creative Center, Semrush/Ahrefs,
+        Social Blade, Brandwatch) siguen activas y con las mismas URLs."
 ---
 
 # Datos: Herramientas de Inteligencia Competitiva

@@ -234,12 +234,14 @@ Oportunidad identificada: [qué haría diferente]
 ```yaml
 ---
 data_file: content-strategy-benchmarks
-last_updated: 2025-05-26
+last_updated: 2026-07-16
 validity_period: 6 months
-next_update_expected: 2025-11-26
+next_update_expected: 2027-01-16
 notes: "Los benchmarks orgánicos cambian con los algoritmos.
         Verificar contra datos propios — siempre más relevantes
-        que los benchmarks de industria."
+        que los benchmarks de industria.
+        Revisión julio 2026: rangos del ciclo 2025 conservados como
+        referencia direccional — declararlos como estimados orientativos."
 ---
 ```
 

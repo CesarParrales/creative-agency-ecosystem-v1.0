@@ -1,15 +1,15 @@
 ---
 data_file: genai-suites
-last_updated: 2025-05-01
-primary_source: Documentación oficial de cada plataforma + observación de mercado
+last_updated: 2026-07-16
+primary_source: Documentación oficial de cada plataforma + comparativas de mercado julio 2026
 validity_period: 4 months
-next_update_expected: 2025-09-01
+next_update_expected: 2026-11-16
 notes: "El ecosistema de IA generativa cambia muy rápido. Este archivo debe
         revisarse cada vez que una suite lance capacidades significativamente nuevas.
         Los modelos subyacentes cambian — las suites son más estables."
 ---
 
-# Datos: Suites de Producción Generativa 2025
+# Datos: Suites de Producción Generativa 2026
 
 ## Principio de uso
 Referenciar siempre la SUITE como entorno de trabajo, no el modelo específico.
@@ -60,43 +60,81 @@ Acceso: Free tier + Pro mensual
 
 ## Video y Motion
 
+### Panorama del mercado (julio 2026)
+```
+No existe una suite única ganadora — la elección depende del uso:
+  Google Veo 3.1: referencia en realismo físico y AUDIO NATIVO sincronizado.
+    Clips hasta ~120s vía Flow/Gemini. Opción más segura para enterprise
+    (Vertex AI, SynthID). Acceso desde Google AI Pro o dentro de Adobe Firefly.
+  Kling 3.0: mejor relación calidad/precio para volumen de social.
+    Movimiento humano y lip-sync líderes, salida hasta 4K, audio nativo.
+    Precaución legal: la licencia otorga derecho de uso, no propiedad plena,
+    y el tier gratuito bloquea uso comercial.
+  Runway Gen-4.5: estándar para control creativo fino (motion brush,
+    camera controls, entrenamiento de modelos propios).
+  Seedance 2.0 (ByteDance/Dreamina): preferida para contenido comercial
+    y de producto por su adherencia al prompt.
+  ⚠️ OpenAI Sora: descontinuada — la app de consumo cerró en abril 2026
+    y la API se apaga el 24 de septiembre de 2026. NO construir flujos
+    de trabajo sobre Sora; migrar a Veo o Seedance.
+
+Fuente: comparativas de mercado julio 2026 (tech-insider.org, socialcrawl.dev,
+        pixo.video). Verificar precios y licencias en el sitio del proveedor.
+```
+
 ### Runway ML
 ```
-Entorno: runwayml.com
+Entorno: runwayml.com (modelo actual: Gen-4.5)
 Capacidades: Text-to-video, image-to-video, video-to-video,
              motion brush (animar partes específicas), 
              green screen generativo, inpainting de video,
              multi-motion brush, camera controls
-Diferenciador: La suite más completa para producción audiovisual generativa.
-               Camera controls permite especificar movimiento de cámara.
+Diferenciador: La suite más completa para control creativo fino —
+               la generación vive dentro de una suite de edición real.
 Flujo: Referencia visual + prompt → generar clip → iterar → editar en timeline
 Ideal para: Prototipos de hero film, motion del KV, efectos visuales
-Acceso: Suscripción mensual con créditos por generación
+Acceso: Free tier limitado + suscripción mensual con créditos (desde ~$12-15/mes)
+```
+
+### Google Veo (Flow / Gemini)
+```
+Entorno: Flow, Gemini, AI Studio, API de Vertex AI (modelo actual: Veo 3.1)
+Capacidades: Text-to-video e image-to-video con audio nativo sincronizado
+             (diálogo, ambiente, efectos), clips de hasta ~120s,
+             upscale a 4K, marca de agua de procedencia SynthID
+Diferenciador: El mayor realismo físico y el único ecosistema con
+               garantías enterprise (IAM, SLA) vía Google Cloud.
+Flujo: Prompt de escena + referencia → generar con audio → iterar en Flow
+Ideal para: Piezas cinemáticas 16:9, hero films, spots con sonido integrado
+Acceso: Google AI Pro (~$20-29/mes) o consumo por API; también dentro de Adobe Firefly
 ```
 
 ### Pika Labs
 ```
-Entorno: pika.art
+Entorno: pika.art (modelo actual: 2.5)
 Capacidades: Text-to-video, image-to-video, video-to-video,
              inflate (convertir imagen en video 3D), 
              scene editor, add sound
 Diferenciador: Más accesible que Runway, mejor para formatos de redes.
-               Inflate es único para ciertos efectos visuales.
+               La opción de menor costo para clips rápidos y efectos.
 Flujo: Imagen del KV → animate → ajustar → exportar para social
 Ideal para: Reels, Stories animadas, contenido de social de velocidad media
-Acceso: Free tier + planes mensuales
+Acceso: Free tier + planes mensuales (desde ~$8/mes anual)
 ```
 
 ### Kling AI
 ```
-Entorno: klingai.com
-Capacidades: Text-to-video, image-to-video, alta duración (hasta 3min),
-             movimiento realista, lip sync experimental
-Diferenciador: Generaciones de mayor duración que competidores.
-               Movimiento de cámara más natural.
+Entorno: klingai.com (modelo actual: 3.0 / Turbo / Omni)
+Capacidades: Text-to-video, image-to-video, clips 5-15s (modo Narrative),
+             salida hasta 4K, audio nativo (3.0 Audio-Visual),
+             movimiento humano y lip-sync líderes del mercado
+Diferenciador: Mejor relación calidad/precio para volumen de social.
+               Créditos gratuitos diarios.
 Flujo: Referencia + prompt de escena → generar → seleccionar mejor take
-Ideal para: Clips más largos, contenido narrativo, demostraciones
-Acceso: Créditos por generación
+Ideal para: Social 9:16 con humanos fotorrealistas, storytelling estilizado
+Acceso: Créditos diarios gratis (sin uso comercial) + Standard ~$10/mes
+Precaución: la licencia otorga derecho de uso, no propiedad — revisar
+            términos antes de usar en campaña pagada
 ```
 
 ### Adobe Premiere AI + After Effects AI
@@ -195,17 +233,45 @@ Acceso: Free con límite mensual
 
 ---
 data_file: design-trends-current
-last_updated: 2025-05-01
-primary_source: Pinterest Trends Q1 2025 + Behance 2025 + Adobe Color + WGSN + observación de mercado
+last_updated: 2026-07-16
+primary_source: Adobe 2026 Creative Trends Forecast + Behance 2026 + Pantone + comparativas de mercado julio 2026
 validity_period: 5 months
-next_update_expected: 2025-10-01
+next_update_expected: 2026-12-16
 notes: "Tendencias de DISEÑO GRÁFICO — vigencia 6-12 meses. NO incluye tendencias
         de social media (esas no se documentan aquí — ver references/05-reactive-protocol.md).
         Cuando este archivo supere los 5 meses de antigüedad, validar contra
         Pinterest Trends, Behance, y Adobe Color antes de aplicar."
 ---
 
-# Datos: Tendencias de Diseño Gráfico 2025
+# Datos: Tendencias de Diseño Gráfico 2026
+
+## Actualización 2026 — qué cambió respecto al ciclo 2025
+
+```
+El eje del año es la reacción a la saturación de contenido generado por IA:
+la imperfección intencional se volvió señal de autenticidad y de autoría humana.
+
+1. Imperfección como estrategia: texturas rugosas, asimetría, grillas visibles,
+   letterforms irregulares y estética "anti-polish". Marcas como Affinity y
+   Eventbrite rediseñaron hacia marcas menos corporativas y más humanas.
+2. Tipografía expresiva domina: serifs "wonky" y dibujadas a mano reemplazan
+   a las sans-serif geométricas de los 2010s. El 29% de los logos nuevos usa
+   tipografía estilística como elemento principal de marca (LogoLounge).
+3. Color 2026: Pantone Color of the Year es Cloud Dancer (11-4201), un blanco
+   aéreo que funciona como base neutra. Se combina con acentos saturados
+   (azul eléctrico, coral neón) y paletas tierra (terracota, verde musgo).
+4. Identidades dinámicas: el logo se adapta por contexto — dark mode,
+   íconos de app, animación para social. Sistemas de marca, no assets estáticos.
+5. Localidad y herencia cultural: patrones y símbolos de tradición regional,
+   fotografía candid estilo documental (Adobe 2026 Creative Trends).
+
+Las tendencias del ciclo 2025 documentadas abajo siguen vigentes en su
+mayoría (editorial-first, autenticidad anti-stock, degradados orgánicos);
+se conservan como referencia con esta actualización como capa superior.
+
+Fuentes: Adobe 2026 Creative Trends Forecast, Behance Design Trends 2026,
+         Pantone, LogoLounge vía análisis de mercado (julio 2026).
+```
 
 ## Importante: qué son y qué no son estas tendencias
 
@@ -344,10 +410,13 @@ Aplicación:  Piezas de marca de alta percepción, interfaces de apps premium.
 
 ---
 data_file: influencer-brief-templates
-last_updated: 2025-05-01
+last_updated: 2026-07-16
 primary_source: IAB Influencer Marketing Standards + observación de mercado LATAM
-validity_period: 6 months
-next_update_expected: 2025-11-01
+validity_period: 12 months
+next_update_expected: 2027-07-16
+notes: "Los templates de brief son estructurales y estables. Los benchmarks de
+        engagement incluidos abajo son estimados orientativos del ciclo 2025 —
+        validar contra datos reales de la plataforma antes de calificar perfiles."
 ---
 
 # Datos: Templates de Brief para Influencers
