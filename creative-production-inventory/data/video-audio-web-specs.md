@@ -1,9 +1,12 @@
 ---
 data_file: video-audio-specs
-last_updated: 2025-05-01
+last_updated: 2026-07-16
 primary_source: Broadcast standards + Platform guidelines + Adobe specs
 validity_period: 12 months
-next_update_expected: 2026-05-01
+next_update_expected: 2027-07-16
+notes: "Revisión de julio 2026: estándares broadcast (Rec.709, -23 LUFS),
+        niveles de loudness digital (-14 LUFS) y formatos de subtítulos sin
+        cambios. Estos estándares técnicos son estables entre ciclos."
 ---
 
 # Datos: Especificaciones de Video, Audio y Producción Audiovisual
@@ -88,15 +91,17 @@ Guión:      Máximo 75 palabras para 30s (ritmo de locución estándar)
 
 ---
 data_file: web-app-specs
-last_updated: 2025-05-01
+last_updated: 2026-07-16
 primary_source: W3C Web Standards + Apple HIG + Google Material Design 3 + WCAG 2.1
 validity_period: 12 months
-next_update_expected: 2026-05-01
+next_update_expected: 2027-07-16
+notes: "Revisión de julio 2026: Core Web Vitals (LCP/INP/CLS), umbrales WCAG AA
+        y guías de plataforma sin cambios estructurales desde el ciclo anterior."
 ---
 
 # Datos: Especificaciones Web, Micrositios y Apps
 
-## Performance web (Core Web Vitals 2025)
+## Performance web (Core Web Vitals)
 
 ```
 LCP (Largest Contentful Paint):   < 2.5s   ← Como se siente que carga
