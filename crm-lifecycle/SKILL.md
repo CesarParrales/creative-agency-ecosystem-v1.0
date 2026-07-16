@@ -308,9 +308,13 @@ EL FEEDBACK LOOP (crítico para mejorar el scoring):
 ```yaml
 ---
 data_file: crm-platform-comparison
-last_updated: 2025-05-26
+last_updated: 2026-07-16
 validity_period: 12 months
-next_update_expected: 2026-05-26
+next_update_expected: 2027-07-16
+notes: "Revisión julio 2026: el panorama de plataformas (Mailchimp,
+        ActiveCampaign, HubSpot, Salesforce) sigue estructuralmente igual.
+        Verificar precios y tiers directamente con el proveedor antes
+        de recomendar una implementación."
 ---
 ```
 

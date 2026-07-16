@@ -1,17 +1,22 @@
 ---
 data_file: channel-benchmarks
-last_updated: 2025-05-01
+last_updated: 2026-07-16
 primary_source: WordStream 2025, Meta Business, Google, Mailchimp, HubSpot, Statista
 validity_period: 6 months
-next_update_expected: 2025-11-01
+next_update_expected: 2027-01-16
 agent_instruction: >
   AL LEER ESTE ARCHIVO: comparar next_update_expected contra la fecha actual.
   Si la fecha actual supera next_update_expected, declarar como referencia
   histórica (Tier 4) y alertar al usuario antes de usar para evaluación.
   Los benchmarks de plataformas cambian con la competencia del mercado.
+notes: >
+  Revisión julio 2026: los rangos conservan el ciclo 2025 como referencia
+  direccional — no se encontró un estudio consolidado más reciente de acceso
+  público que los reemplace. Declarar siempre como estimados orientativos;
+  los benchmarks propios del cliente prevalecen sobre estos rangos.
 ---
 
-# Datos: Benchmarks de Performance por Canal 2025
+# Datos: Benchmarks de Performance por Canal
 
 ⚠️ Verificar vigencia contra fecha actual antes de usar.
 Los benchmarks varían por industria, mercado, estacionalidad y formato.

@@ -1,12 +1,16 @@
 ---
 data_file: influencer-benchmarks-legal
-last_updated: 2025-05-26
+last_updated: 2026-07-16
 primary_source: Influencer Marketing Hub 2025, LATAM Creator Economy Report, observación de mercado
 validity_period: 6 months
-next_update_expected: 2025-11-26
+next_update_expected: 2027-01-16
 notes: "Las tarifas de influencers varían significativamente por mercado,
         categoría, y momento del mercado. Estas son referencias orientativas.
-        Los datos propios del cliente (campañas anteriores) siempre prevalecen."
+        Los datos propios del cliente (campañas anteriores) siempre prevalecen.
+        Revisión julio 2026: rangos del ciclo 2025 conservados como referencia
+        direccional — validar tarifas contra cotizaciones reales del mercado
+        antes de presupuestar. Los requisitos legales de divulgación (#Ad /
+        #Publicidad) no han cambiado."
 ---
 
 # Datos: Benchmarks y Requisitos Legales — Influencer Marketing
