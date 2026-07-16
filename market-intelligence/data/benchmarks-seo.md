@@ -1,16 +1,21 @@
 ---
 data_file: platform-benchmarks
-last_updated: 2025-05-01
-primary_source: WordStream 2025, Statista, Meta Business, Google, LinkedIn Marketing Solutions
+last_updated: 2026-07-16
+primary_source: WordStream 2025, Statista, Meta Business, Google, LinkedIn Marketing Solutions; SEO/AEO actualizado con Seer Interactive, Ahrefs, BrightEdge y SparkToro (2026)
 validity_period: 6 months
-next_update_expected: 2025-11-01
+next_update_expected: 2027-01-16
 agent_instruction: >
   AL LEER ESTE ARCHIVO: comparar next_update_expected contra la fecha actual.
   Si la fecha actual supera next_update_expected, declarar los datos como
   referencia histórica (Tier 4) y alertar al usuario antes de usarlos.
+notes: >
+  Revisión julio 2026: los benchmarks de paid media (Google, Meta, LinkedIn,
+  TikTok, email) conservan el ciclo 2025 como referencia direccional — no se
+  encontró un estudio consolidado más reciente de acceso público. La sección
+  SEO fue reescrita con datos 2026 por el cambio estructural de AI Overviews.
 ---
 
-# Datos: Benchmarks de Plataformas 2025
+# Datos: Benchmarks de Plataformas
 
 ⚠️ INSTRUCCIÓN: verificar vigencia contra la fecha actual antes de usar.
 Estos datos tienen vida útil de 6 meses. Los benchmarks de plataformas
@@ -114,30 +119,65 @@ Unsubscribe rate aceptable: < 0.5%
 Bounce rate objetivo:       < 2%
 ```
 
-## SEO — Benchmarks de CTR por posición (2025)
+## SEO — Benchmarks de CTR por posición (actualizado 2026)
 
 ```
-Posición 1:  27.6% CTR promedio
-Posición 2:  15.8%
-Posición 3:  11.0%
-Posición 4:  8.4%
-Posición 5:  6.3%
-Posición 6-10: 2-4%
-Página 2+:   < 1%
+⚠️ CAMBIO ESTRUCTURAL: el CTR por posición ya no predice tráfico por sí solo.
+El factor determinante es si la query dispara un AI Overview.
 
-Featured Snippet: 35-43% CTR (depende de la query)
-AI Overview (Google): reduce CTR orgánico en 15-30% en queries afectadas
+CTR por posición SIN AI Overview (referencia Backlinko/Ahrefs):
+  Posición 1:  ~26-27%
+  Posición 2:  ~12-16%
+  Posición 3:  ~7-11%
+  Posición 4-5: ~5-8%
+  Posición 6-10: 2-4%
+  Página 2+:   < 1%
+
+Impacto de AI Overviews (datos 2025-2026):
+  Cobertura: ~48% de las queries rastreadas disparan AI Overview
+             (BrightEdge, febrero 2026)
+  Supresión de CTR en posición 1: -58% cuando hay AIO (Ahrefs, dic 2025)
+  CTR orgánico con AIO presente: cayó a 1.3% en dic 2025 y rebotó a 2.4%
+             en feb 2026 (Seer Interactive, 25.1M impresiones)
+  Zero-click: ~65% de las búsquedas de Google terminan sin clic;
+             ~83% cuando hay AI Overview (SparkToro/Datos, Semrush)
+
+La nueva economía de la citación (AEO/GEO):
+  Marcas citadas dentro del AI Overview ganan 35-120% más clics orgánicos
+    por impresión que las no citadas en la misma SERP (Seer Interactive 2026).
+  El tráfico referido desde motores de IA convierte 4-9x mejor que el
+    orgánico tradicional (Loganix/Seer, abril 2026 — dato direccional).
+  Prioridad de auditoría GEO: páginas de comparación (disparan AIO en ~95%)
+    y de formato pregunta (~86%).
+
+Featured Snippet: 35-43% CTR (dato del ciclo 2025, en revisión por AIO)
 ```
 
 ---
 data_file: seo-ranking-factors
-last_updated: 2025-05-01
-primary_source: Google Search Documentation + SEMrush Ranking Factors Study 2024 + observación de mercado
+last_updated: 2026-07-16
+primary_source: Google Search Documentation + SEMrush Ranking Factors Study 2024 + estudios GEO/AEO 2026 + observación de mercado
 validity_period: 12 months
-next_update_expected: 2026-05-01
+next_update_expected: 2027-07-16
 ---
 
-# Datos: Factores de Ranking SEO 2025
+# Datos: Factores de Ranking SEO 2026
+
+## Nueva disciplina obligatoria: GEO / AEO
+
+```
+La optimización para motores generativos (GEO) y de respuesta (AEO) dejó
+de ser opcional: 43% de los marketers ya implementan estrategias GEO,
+frente a casi cero en 2025 (Goodfirms 2026). El objetivo cambia de la
+posición en la lista de enlaces a la CITACIÓN dentro de la respuesta de IA.
+
+Factores que favorecen la citación en AI Overviews y LLMs:
+  □ E-E-A-T reforzado — los sistemas de IA lo usan como filtro de confianza
+  □ Estructura de respuesta directa (párrafo-respuesta al inicio de la página)
+  □ Datos originales, cifras citables y definiciones claras
+  □ Schema markup y contenido con formato pregunta/comparación
+  □ Menciones de marca consistentes en fuentes que los LLMs indexan
+```
 
 ## Factores confirmados por Google (orden de impacto estimado)
 
