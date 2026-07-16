@@ -8,8 +8,8 @@
 #   Windsurf              → AGENTS.md en la raíz del proyecto
 #   Cualquier agente      → que lea archivos de configuración en la raíz
 #
-# Última actualización: 2025-05-01
-# Versión: 1.0.0
+# Última actualización: 2026-07-16
+# Versión: 1.1.0
 
 ---
 
@@ -59,20 +59,7 @@ PRODUCCIÓN
 
 EJECUCIÓN TÁCTICA DIGITAL — Market Intelligence
   market-intelligence/SKILL.md
-
-  performance-analytics/SKILL.md
-    → Análisis de performance cross-canal (CSV/Excel/PDF/datos pegados)
-    → Normalización de métricas, benchmarks, diagnóstico de causa raíz
-    → Formatos: ejecutivo, operativo, campaña puntual, semanal
-    → Conecta con neurocreativity, media-planning, market-intelligence
-  performance-analytics/SKILL.md
-    → Análisis de performance de campañas y canales
-    → Normalización cross-canal de métricas
-    → Diagnóstico de causa raíz y recomendaciones
-    → Formatos de reporte por audiencia (ejecutivo, operativo, semanal)
-    → Soporta: archivos adjuntos (CSV/Excel/PDF), datos pegados, MCP
-
-           ← Reemplaza las 17 skills de Ryze AI
+    ← Reemplaza las 17 skills de Ryze AI
     → Competitor Teardown estratégico (posicionamiento, mensajes, territorio)
     → ICP Research (audiencia a nivel identitario, tensiones, decisión de compra)
     → Landing Page Audit (CRO, conversión, coherencia de mensajes)
@@ -88,6 +75,12 @@ EJECUCIÓN TÁCTICA DIGITAL — Market Intelligence
      Declarar: cliente, tipo de análisis (A/B/C), destino del output.
      Sin contexto definido → preguntar antes de ejecutar.
 
+  performance-analytics/SKILL.md
+    → Análisis de performance cross-canal (CSV/Excel/PDF/datos pegados)
+    → Normalización de métricas, benchmarks, diagnóstico de causa raíz
+    → Formatos de reporte por audiencia: ejecutivo, operativo,
+      campaña puntual, semanal
+    → Conecta con neurocreativity, media-planning, market-intelligence
 
 GESTIÓN DE AGENCIA Y CLIENTE
   client-management/SKILL.md
@@ -98,7 +91,6 @@ GESTIÓN DE AGENCIA Y CLIENTE
     → Planificación de timelines, asignación de tareas por disciplina,
       seguimiento interno, estimación de horas y costos, retrospectivas
 
-
   brand-management/SKILL.md
     → Auditoría de consistencia, aprobación de materiales,
       onboarding de proveedores, gestión de evolución de identidad
@@ -108,6 +100,9 @@ GESTIÓN DE AGENCIA Y CLIENTE
       construcción de comunidad, métricas de contenido orgánico
 
   pr-management/SKILL.md
+    → Comunicados de prensa, relaciones con medios, PR digital,
+      gestión de crisis, preparación de voceros
+
   influencer-strategy/SKILL.md
     → Estrategia, calificación de perfiles, brief creativo,
       negociación, contratos, gestión de relaciones, ROI real
@@ -120,14 +115,7 @@ GESTIÓN DE AGENCIA Y CLIENTE
     → Arquitectura de CRM, segmentación, lead scoring,
       lifecycle stages, automatizaciones, integración con ventas
 
-    → Comunicados de prensa, relaciones con medios, PR digital,
-      gestión de crisis, preparación de voceros
-
-  agency-deck/SKILL.md
-    → Presentaciones ejecutivas al cliente basadas en outputs del ecosistema
-
 OPTIMIZACIÓN DE PROMPTS
-
   prompt-engineer/SKILL.md
     → Optimiza prompts rough para cualquier herramienta de IA
     → Modo aislado: optimiza sin contexto del ecosistema
@@ -137,34 +125,9 @@ OPTIMIZACIÓN DE PROMPTS
                Figma AI, v0.dev, Claude Code, Cursor, LLMs generales
 
 PRESENTACIONES Y DECKS
-
-
-  brand-management/SKILL.md
-    → Auditoría de consistencia, aprobación de materiales,
-      onboarding de proveedores, gestión de evolución de identidad
-
-  content-strategy/SKILL.md
-    → Pilares de contenido, calendario editorial, estrategia por canal,
-      construcción de comunidad, métricas de contenido orgánico
-
-  pr-management/SKILL.md
-  influencer-strategy/SKILL.md
-    → Estrategia, calificación de perfiles, brief creativo,
-      negociación, contratos, gestión de relaciones, ROI real
-
-  primary-research/SKILL.md
-    → Diseño de encuestas, guías de entrevistas, focus groups,
-      análisis cualitativo/cuantitativo, síntesis de insights
-
-  crm-lifecycle/SKILL.md
-    → Arquitectura de CRM, segmentación, lead scoring,
-      lifecycle stages, automatizaciones, integración con ventas
-
-    → Comunicados de prensa, relaciones con medios, PR digital,
-      gestión de crisis, preparación de voceros
-
   agency-deck/SKILL.md
     → Presentaciones ejecutivas para agencia y cliente
+      basadas en outputs del ecosistema
     → 6 tipos de deck: pitch, estrategia de marca, concepto creativo,
       plan de medios, reporte de resultados, campaña completa
     → Sistema visual moderno: tipografía grande, look editorial,
@@ -207,22 +170,22 @@ media-planning
 creative-production-inventory
 ```
 
-Las skills de Ryze AI operan en una capa paralela de ejecución táctica.
-Se pueden activar en cualquier punto de la cadena cuando se necesita
+Los módulos de market-intelligence operan en una capa paralela de ejecución
+táctica. Se pueden activar en cualquier punto de la cadena cuando se necesita
 auditoría, research, o análisis de datos de plataformas:
 
 ```
-brand-strategy ←── Ryze: Competitor Teardown
-                        ICP Research Assistant
-advertising-insight ←── Ryze: ICP Research Assistant
-media-planning ←── Ryze: Ad Spend Allocator
-                        Google/Meta/LinkedIn Ads Audit
-creative-production ←── Ryze: Landing Page Audit
-                              Email Sequence Writer
+brand-strategy ←── market-intelligence: Competitor Teardown
+                                        ICP Research
+advertising-insight ←── market-intelligence: ICP Research
+media-planning ←── market-intelligence: Ad Spend Allocator
+                                        Google/Meta/LinkedIn Ads Audit
+creative-production ←── market-intelligence: Landing Page Audit
+                                             Email Sequence Writer
 ```
 
-Regla de entrada para cualquier skill de Ryze:
-  → Siempre cargar ryze-intake-protocol.md primero
+Regla de entrada para cualquier módulo de market-intelligence:
+  → Siempre cargar market-intelligence/references/00-context-protocol.md primero
   → Siempre declarar: cliente, tipo de análisis, destino del output
 
 ---
@@ -251,11 +214,15 @@ Solo la comparación contra next_update_expected y la fecha actual lo determina.
 Skills con datos de vigencia variable (verificar siempre):
   media-planning: todos los archivos en /data/ tienen next_update_expected
   brand-strategy: data/cultural-models-intelligence.md
-  creative-production-inventory: data/platform-specs.md, data/genai-suites.md,
-                                  data/design-trends-current.md
+  creative-production-inventory: data/platform-specs.md,
+                                  data/genai-trends-influencer.md,
+                                  data/video-audio-web-specs.md
+  prompt-engineer: data/routing-suites-models.md
 ```
 
 ---
+
+## Estándar de escritura — TRANSVERSAL
 
 Este estándar opera sobre cada respuesta, independientemente de qué skill
 esté activa. No requiere activación explícita. Es una propiedad del agente.
