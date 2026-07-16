@@ -1,13 +1,13 @@
 ---
 data_file: ecuador-andean
-last_updated: 2025-06-01
-primary_source: Mentinno — Estado Digital Ecuador Abril 2025
-source_publication_date: 2025-04-01
-secondary_source: Mentinno — Estado Digital Ecuador Noviembre 2025 (existe, contenido completo requiere acceso)
+last_updated: 2026-07-16
+primary_source: DataReportal / Kepios — Digital 2026 Ecuador (datos a octubre 2025)
+source_publication_date: 2026-02-01
+secondary_source: Mentinno — Estado Digital Ecuador Mayo 2026 (existe en mentinno.com, el PDF completo requiere descarga directa); Mentinno Abril 2025 para detalle de TikTok por provincia y NSE
 markets_covered: [Ecuador, Colombia, Perú, Bolivia]
 tier: 3
 validity_period: 3 months
-next_update_expected: 2025-09-01
+next_update_expected: 2026-10-16
 agent_instruction: >
   AL LEER ESTE ARCHIVO: comparar next_update_expected contra la fecha actual del sistema.
   Si la fecha actual supera next_update_expected, ejecutar este bloque antes de usar los datos:
@@ -34,15 +34,15 @@ notes: >
 ---
 
 # Datos: Ecuador y Mercados Andinos
-# Fuente más reciente verificada: Mentinno Estado Digital Abril 2025
-# Existe Noviembre 2025 — verificar en mentinno.com para datos actualizados
+# Fuente más reciente verificada: DataReportal Digital 2026 Ecuador (octubre 2025)
+# Existe Mentinno Mayo 2026 — descargar en mentinno.com para detalle local
 
 ## ⚠️ INSTRUCCIÓN DE AUTO-EVALUACIÓN AL CARGAR ESTE ARCHIVO
 
 Antes de usar cualquier dato de este archivo, ejecutar:
 
 ```
-FECHA DE ESTE ARCHIVO: abril 2025
+FECHA DE ESTE ARCHIVO: julio 2026 (datos base a octubre 2025)
 FECHA ACTUAL DEL SISTEMA: [leer del contexto de la conversación]
 DIFERENCIA: [calcular]
 
@@ -60,53 +60,63 @@ SI diferencia <= 3 meses:
 
 ## Ecuador — Indicadores base
 
-### Datos verificados (Mentinno Abril 2025 + DataReportal Enero 2025)
+### Datos verificados (DataReportal Digital 2026 Ecuador — octubre 2025)
 
 ```
-Población total:              ~18.2-18.3 millones (enero 2025)
-Conexiones móviles activas:   18.0 millones (98.8% de la población)
-Usuarios de internet:         15.2 millones (83.7% de penetración)
-Usuarios de redes sociales:   13.5 millones identidades (74% de la población)
-Crecimiento usuarios sociales: +822 mil (+6.5% vs. 2024)
+Población total:              ~18.4 millones
+Conexiones móviles activas:   18.4 millones (100% de la población; 95.8% broadband 3G/4G/5G)
+Usuarios de internet:         15.4 millones (83.9% de penetración; +161 mil, +1.1% anual)
+Población offline:            2.96 millones (16.1%)
+Usuarios de redes sociales:   15.4 millones de identidades (84.0% de la población)
+Crecimiento usuarios sociales: +2.4 millones (+18.6% vs. finales de 2024)
+Velocidad móvil mediana:      39.43 Mbps de descarga (red celular)
 
-Fuente: DataReportal Digital 2025 Ecuador (enero 2025) + Mentinno Abril 2025
+Fuente: DataReportal / Kepios — Digital 2026 Ecuador (datos a octubre 2025)
 ```
 
-### Nota sobre discrepancia en datos de usuarios de internet
+### Contexto estructural (Mentinno Insights 2026)
 ```
-DataReportal enero 2025: 15.2 millones de usuarios de internet
-Mentinno abril 2025:     18.2 millones de internautas
+✓ La IA ya supera a la pauta display como fuente de tráfico en medios
+  ecuatorianos: tráfico desde Gen AI 1.17% vs. display 0.63%.
+✓ Los 10 medios locales más visitados cayeron -28.22% en visitas entre
+  enero 2025 y abril 2026 (los motores de IA retienen al usuario).
+✓ Velocidad de internet fijo competitiva (puesto 48 mundial), pero
+  asequibilidad baja (puesto 104): el costo limita la adopción.
 
-La discrepancia se debe a diferencias metodológicas en la definición de "usuario de internet".
-DataReportal usa criterio de acceso regular. Mentinno incluye conexiones más amplias.
-Para planning conservador: usar el dato DataReportal (15.2M).
-Para alcance máximo estimado: usar Mentinno (18.2M).
+Fuente: Mentinno Insights #125 / Estado Digital Ecuador 2026
 ```
 
 ---
 
 ## Redes sociales en Ecuador — Audiencias publicitarias
 
-### Datos Mentinno Abril 2025 (cifras a febrero-abril 2025, adultos 18+)
+### Datos DataReportal Digital 2026 Ecuador (ad reach a octubre 2025)
 
 ```
-Plataforma          Usuarios totales     Usuarios 18+    Tendencia
-─────────────────────────────────────────────────────────────────
-TikTok              15.6 millones        ~11.4M est.     ↑ Líder y creciendo
-                    (total, incluye -18) 
-Meta (ecosistema)   15.5 millones        15.5M (18+)     → Estable
-Facebook            7.0 millones         7.0M (18+)      ↓ En descenso
-Instagram           7.2 millones         7.2M (18+)      ↑ Creciendo
-YouTube             ~11.4 millones       est.            ↑ Alto consumo
-Spotify             4.4 millones         4.4M            ↑ Creció de 3M a 4.4M
-LinkedIn            ~1.8 millones        1.8M            → Estable
-Twitter / X         ~1.9 millones        1.9M (18+)      ↓ Leve descenso
+Plataforma   Alcance publicitario    % población   Variación anual
+──────────────────────────────────────────────────────────────────
+TikTok       15.4 millones (18+)     100.2% de     ↑ +2.41M (+18.6%) — líder
+                                     internautas
+Facebook     12.5 millones           68.2%         → +100 mil (+0.8%)
+YouTube      11.5 millones           62.7%         → +100 mil (+0.9%)
+Messenger    7.20 millones           39.3%         ↓ -350 mil (-4.6%)
+Instagram    7.00 millones           38.2%         ↑ +450 mil (+6.9%)
+LinkedIn     ~5.8 millones*          31.6%         ↑ +800 mil (+16.0%)
+Snapchat     1.91 millones           10.4%         ↓ -253 mil (-11.7%)
+X (Twitter)  1.69 millones           9.2%          ↓ Nicho en descenso
+Reddit       ~0.72 millones          3.9%          ↑ +476 mil (dato con advisory)
 
-Fuente: Mentinno 2025, TikTok Ads (datos al 20 marzo 2025),
-        Facebook/Meta Ads Manager, LinkedIn Ads, Spotify Ads.
+* LinkedIn reporta miembros registrados, no usuarios activos mensuales.
+Fuente: DataReportal Digital 2026 Ecuador — herramientas de planificación
+        publicitaria de cada plataforma (octubre 2025).
+
+Nota metodológica sobre Facebook: Meta reporta 12.5M de ad reach;
+Mentinno abril 2025 reportaba 7.0M para Facebook con otro criterio de
+medición. Para planning conservador usar el rango 7-12.5M y verificar
+directamente en Ads Manager con la segmentación real de la campaña.
 ```
 
-### TikTok en Ecuador — Detalle de audiencia (Mentinno Abril 2025)
+### TikTok en Ecuador — Detalle de audiencia (Mentinno Abril 2025 — referencia histórica para distribución por edad y provincia; el total actualizado es 15.4M según TikTok Ads octubre 2025)
 ```
 Total cuentas:      15.6 millones (incluye menores de 18 — 25-27% estimado)
 Adultos 18+:        ~11.4 millones estimado
@@ -147,20 +157,22 @@ Temas más buscados en TikTok Ecuador:
 
 ## Estructura de medios en Ecuador
 
-### Digital — Jerarquía por alcance (actualizada abril 2025)
+### Digital — Jerarquía por alcance (actualizada con datos de octubre 2025)
 ```
 Tier 1 (alcance masivo):
-  TikTok (15.6M total), Meta ecosistema (15.5M adultos), YouTube (~11.4M)
+  TikTok (15.4M — 18+), Facebook (12.5M), YouTube (11.5M)
   → Ninguna campaña de alcance masivo los ignora si hay conectividad
 
 Tier 2 (alta relevancia por segmento):
-  Spotify (4.4M — NSE medio-alto, 25-45, urbano) ← subió significativamente
-  LinkedIn (1.8M — B2B, profesionales)
+  Instagram (7.0M — NSE medio-alto, 18-40, creciendo +6.9%)
+  Spotify (4.4M según Mentinno abril 2025 — NSE medio-alto, 25-45, urbano)
+  LinkedIn (~5.8M miembros registrados — B2B; el activo real es menor)
   Google Search (intención de compra activa)
 
 Tier 3 (nichos o complementos):
-  Twitter/X (~1.9M — conversación, política, fútbol) — en descenso
-  Pinterest — audiencia pequeña en Ecuador
+  Twitter/X (1.69M — conversación, política, fútbol) — en descenso
+  Snapchat (1.91M — jóvenes, en descenso -11.7%)
+  Pinterest y Reddit — audiencias pequeñas en Ecuador
 ```
 
 ### Medios tradicionales (sin cambios estructurales vs. datos anteriores)
@@ -203,6 +215,9 @@ NSE D/E (~45-50%):
 
 ```
 ⚠️ ESTOS BENCHMARKS SON ESTIMADOS ORIENTATIVOS
+Vigencia declarada: abril 2025. No se encontró una fuente pública más
+reciente que los reemplace — tratarlos como referencia histórica y
+validar contra datos reales de campaña antes de presupuestar.
 Los benchmarks reales varían por categoría, estacionalidad, y calidad creativa.
 Los datos propios del cliente (Tier 1) siempre los reemplazan.
 

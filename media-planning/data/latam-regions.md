@@ -1,21 +1,36 @@
 ---
 data_file: latam-regions
-last_updated: 2025-02-01
-primary_source: eMarketer LATAM 2024/2025 + Americas Market Intelligence + DataReportal
-source_publication_date: 2025-01-27
+last_updated: 2026-07-16
+primary_source: eMarketer LATAM 2025/2026 + Research and Markets Q1 2026 + DataReportal
+source_publication_date: 2026-02-10
 markets_covered: [Brasil, México, Argentina, Chile, Caribe, Centroamérica]
 tier: 3
 validity_period: 12 months
-next_update_expected: 2026-02-01
+next_update_expected: 2027-02-01
 superseded_by: null
 ---
 
 # Datos: América Latina por Subregión
 
-## Dato marco LATAM 2025
-Digital advertising supera inversión en TV desde 2024 (eMarketer).
-Inversión digital LATAM: USD 25.14 billones proyectados 2025.
-Digital = >55% del total de inversión publicitaria regional.
+## Dato marco LATAM 2026
+El mercado publicitario total de LATAM superó USD 40 billones en 2025
+(eMarketer); digital representa 56.6% del total y llegará a casi dos
+tercios hacia 2029, impulsado por retail media, social y video digital.
+Inversión digital LATAM proyectada 2026: USD 50.1 billones (+10.8% anual;
+Research and Markets, Databook Q1 2026).
+LATAM será la segunda región de mayor crecimiento mundial en inversión
+digital en 2026 (eMarketer, septiembre 2025).
+
+Tendencias 2026 (eMarketer): social commerce acelerado por TikTok Shop,
+microdramas en video, IA como canal de research de producto, y demanda
+de autenticidad frente al contenido sintético.
+
+Nota de vigencia por país: los perfiles de Brasil, México, Argentina,
+Chile, Caribe y Centroamérica conservan cifras del ciclo Digital 2025
+(enero 2025). Los patrones estructurales (plataformas dominantes, rol de
+la TV abierta, diferencias regionales internas) cambian lentamente; para
+cifras exactas de penetración por país, consultar el informe Digital 2026
+del país en datareportal.com.
 
 ## Brasil
 Población: ~215M · Internet: ~88% · Tiempo redes: 3h 49min/día (#1 mundial)

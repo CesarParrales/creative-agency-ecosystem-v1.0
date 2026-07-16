@@ -1,12 +1,20 @@
 ---
 data_file: global-markets
-last_updated: 2025-02-01
+last_updated: 2026-07-16
 primary_source: DataReportal Digital 2025 + We Are Social + plataformas regionales
 source_publication_date: 2025-01-27
+revalidation_note: >
+  Revisión de julio 2026: los patrones estructurales de este archivo
+  (ecosistema cerrado de China, dominancia de LINE en Japón, diversidad
+  lingüística de India, GDPR en Europa, madurez de CTV en Norteamérica)
+  siguen vigentes según el Digital 2026 Mid-Year Global Update (abril 2026).
+  Las cifras puntuales de usuarios por país conservan el ciclo Digital 2025;
+  para números exactos de un país, consultar su informe Digital 2026 en
+  datareportal.com antes de presentar al cliente.
 markets_covered: [China, Japón, India, Europa, EEUU, Canadá, Oceanía, SE Asia, Oriente Medio]
 tier: 3
 validity_period: 12 months
-next_update_expected: 2026-01-31
+next_update_expected: 2027-02-01
 superseded_by: null
 ---
 
