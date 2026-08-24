@@ -22,7 +22,9 @@ full-stack-marketing     → Estrategia y posicionamiento
         ↓
 media-planning v2        → Dónde y cómo se distribuye
         ↓
-creative-production-inventory  ← AQUÍ: qué se produce y cómo
+creative-production-inventory  → Qué se produce y cómo
+        ↓
+frontend-taste           → Implementación web/UI anti-slop (Taste Skill)
 ```
 
 ---

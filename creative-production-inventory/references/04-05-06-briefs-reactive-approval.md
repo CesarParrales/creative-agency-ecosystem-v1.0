@@ -163,8 +163,12 @@ Integración CRM/WhatsApp: [descripción]
 ### Assets necesarios
 [Lista de imágenes, videos, iconos, y animaciones que necesita]
 
-### Herramienta de prototipado
+### Herramienta de prototipado / implementación
 [ ] Figma   [ ] v0.dev   [ ] Bolt.new   [ ] Framer   [ ] Webflow
+[ ] frontend-taste (Cursor/Claude + Taste Skill upstream)
+    → Para landing/micrositio en código con calidad anti-slop y contexto de marca
+    → Install upstream: npx skills add Leonxlnx/taste-skill --skill design-taste-frontend --full-depth
+    → Ver frontend-taste/SKILL.md
 ```
 
 ---

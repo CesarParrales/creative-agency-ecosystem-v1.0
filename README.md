@@ -61,7 +61,8 @@ creative-agency-ecosystem-v1.0/
 │   ├── neurocreativity/         → Concepto creativo validado neurológicamente
 │   ├── full-stack-marketing/    → Estrategia de marketing para cualquier categoría
 │   ├── media-planning/          → Plan de medios digital y 360° (v3)
-│   └── creative-production-inventory/ → Inventario de piezas de producción
+│   ├── creative-production-inventory/ → Inventario de piezas de producción
+│   └── frontend-taste/          → Frontend anti-slop (adaptador Taste Skill)
 │
 ├── INTELIGENCIA Y ANÁLISIS
 │   ├── market-intelligence/     → Competencia, ICP, SEO, ads, email, UTMs
@@ -114,6 +115,7 @@ git push
 ```
 brand-strategy → advertising-insight → neurocreativity
 → full-stack-marketing → media-planning → creative-production-inventory
+→ frontend-taste (piezas web/UI)
 ```
 
 Las skills de inteligencia (market-intelligence, performance-analytics,
@@ -126,5 +128,7 @@ brand-management) operan en paralelo a la cadena creativa.
 
 ## Versión
 
-v1.0.0 — Mayo 2026
-22 skills · ~820KB de contenido · Arquitectura de dos capas
+v1.1.0 — Agosto 2026
+23 skills · Arquitectura de dos capas
+
+Versión anterior: v1.0.0 — Mayo 2026 · 22 skills

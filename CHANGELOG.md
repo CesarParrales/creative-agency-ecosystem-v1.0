@@ -5,6 +5,27 @@ Formato: [Versión] — Fecha — Descripción
 
 ---
 
+## [1.1.0] — Agosto 2026
+
+### Nueva skill
+
+- `frontend-taste` v1.0.0 — Adaptador del ecosistema para
+  [Taste Skill](https://www.tasteskill.dev) (Leonxlnx/taste-skill).
+  Ejecución frontend anti-slop con puente de marca desde brand-strategy,
+  neurocreativity y creative-production-inventory. Incluye enrutamiento a
+  13 variantes upstream, protocolo Design Read, pre-flight adaptado e
+  instrucciones de install con `--full-depth`.
+
+### Actualizaciones transversales
+
+- `CLAUDE.md`, `AGENTS.md`, `.cursorrules` — frontend-taste en cadena
+  de producción y capa paralela con market-intelligence / SDLC
+- `README.md` — estructura y cadena actualizadas (23 skills)
+- `creative-production-inventory` — cross-reference en brief web y cadena
+- `prompt-engineer/data/routing-suites-models.md` — routing Taste Skill
+
+---
+
 ## [1.0.0] — Mayo 2026
 
 ### Skills incluidas (22)

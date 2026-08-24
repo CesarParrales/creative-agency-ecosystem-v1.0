@@ -181,6 +181,31 @@ Meta:        Llama 3.x (todos)
 Mistral:     Mistral Large, Mixtral (todos)
 ```
 
+### Taste Skill / frontend-taste (Cursor, Claude Code, Codex, v0)
+```
+Tipo de prompt:     Brief de diseño + restricciones de marca + referencias visuales
+Estructura:
+  Design Read (una línea): tipo de página, audiencia, vibe, sistema, dials
+  + Contexto de marca (paleta, tipografía, emoción del concepto)
+  + Secciones requeridas del brief web
+  + Anti-referencias explícitas ("no purple AI gradient", "no Inter default")
+  + CTA y objetivo de conversión
+
+Activación en ecosistema:
+  1. Cargar frontend-taste/SKILL.md (adaptador)
+  2. Instalar upstream si falta: design-taste-frontend --full-depth
+  3. Variantes: redesign-existing-projects, image-to-code, gpt-tasteskill
+
+Variantes imagegen (solo mockup, sin código):
+  imagegen-frontend-web / imagegen-frontend-mobile / brandkit
+  → Coordinar con prompt-engineer en modo ecosistema
+
+Parámetros clave (dials upstream):
+  DESIGN_VARIANCE: 1-10 (simetría vs. caos)
+  MOTION_INTENSITY: 1-10 (estático vs. cinemático)
+  VISUAL_DENSITY: 1-10 (gallery vs. cockpit)
+```
+
 ## Regla de aplicación
 
 ```
