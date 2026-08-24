@@ -57,6 +57,13 @@ PRODUCCIÓN
     → Inventario de piezas de producción, specs técnicas por plataforma,
       suites de IA generativa, protocolo reactivo para social media
 
+  frontend-taste/SKILL.md
+    → Ejecución frontend anti-slop — adaptador del ecosistema para
+      Taste Skill (tasteskill.dev / Leonxlnx/taste-skill)
+    → Landing, micrositio, redesign, UI de campaña con contexto de marca
+    → Puente brand-strategy / neurocreativity → implementación en código
+    → Upstream: npx skills add Leonxlnx/taste-skill --skill design-taste-frontend --full-depth
+
 EJECUCIÓN TÁCTICA DIGITAL — Market Intelligence
   market-intelligence/SKILL.md
 
@@ -205,6 +212,8 @@ full-stack-marketing
 media-planning
       ↓
 creative-production-inventory
+      ↓
+frontend-taste              (piezas web/UI del inventario aprobadas)
 ```
 
 Las skills de Ryze AI operan en una capa paralela de ejecución táctica.
@@ -219,6 +228,9 @@ media-planning ←── Ryze: Ad Spend Allocator
                         Google/Meta/LinkedIn Ads Audit
 creative-production ←── Ryze: Landing Page Audit
                               Email Sequence Writer
+frontend-taste      ←── market-intelligence: Landing Page Audit (redesign)
+                      ←── creative-production-inventory: brief web §04.4
+software-engineering-sdlc ←── frontend-taste (cuando el entregable es producto/app completo)
 ```
 
 Regla de entrada para cualquier skill de Ryze:
@@ -253,6 +265,7 @@ Skills con datos de vigencia variable (verificar siempre):
   brand-strategy: data/cultural-models-intelligence.md
   creative-production-inventory: data/platform-specs.md, data/genai-suites.md,
                                   data/design-trends-current.md
+  frontend-taste: data/upstream-sync.md, data/upstream-catalog.md
 ```
 
 ---

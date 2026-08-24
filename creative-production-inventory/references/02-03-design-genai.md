@@ -147,6 +147,13 @@ UI / UX / PROTOTIPOS:
     → Ideal para: validación rápida de concepto web antes de producción full
     → Output: código React/HTML funcional desde descripción en lenguaje natural
 
+  frontend-taste + Taste Skill upstream (tasteskill.dev)
+    → Uso: implementación frontend anti-slop con contexto de marca del ecosistema
+    → Ideal para: landings de campaña, micrositios, redesign audit-first
+    → Flujo: inventario/brief web → frontend-taste → install upstream si falta
+    → Install: npx skills add Leonxlnx/taste-skill --skill design-taste-frontend --full-depth
+    → Ver: frontend-taste/SKILL.md
+
 AUDIO / MÚSICA:
   Udio / Suno
     → Uso: música de campaña original, jingles, sound logos
